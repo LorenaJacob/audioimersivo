@@ -1,0 +1,294 @@
+{
+  "book": {
+    "title": "A missão do Sabão Espumudo",
+    "slug": "a-missao-do-sabao-espumudo",
+    "totalPages": 25,
+    "author": "Lorena Jacob"
+  },
+  "assets": {
+    "globalPath": "../../assets",
+    "bookPath": ".."
+  },
+  "audio": {
+    "waveColor": "#209BAA",
+    "progressColor": "#142A4F",
+    "barWidth": 3,
+    "barGap": 2,
+    "height": 60,
+    "responsive": true,
+    "cursorWidth": 0
+  },
+  "pages": [
+    {
+      "number": "1",
+      "slug": "page-1",
+      "file": "page-1.html",
+      "audio": "audios/pagina01.mp3",
+      "title": "Página 1",
+      "showBackBtn": false,
+      "nextPage": "page-2-3"
+    },
+    {
+      "number": "2-3",
+      "slug": "page-2-3",
+      "file": "page-2-3.html",
+      "audio": "audios/pagina02e03.mp3",
+      "title": "Página 2 & 3",
+      "showBackBtn": true,
+      "prevPage": "page-1",
+      "nextPage": "page-4-5"
+    },
+    {
+      "number": "4-5",
+      "slug": "page-4-5",
+      "file": "page-4-5.html",
+      "audio": "audios/pagina04e05.mp3",
+      "title": "Página 4 & 5",
+      "showBackBtn": true,
+      "prevPage": "page-2-3",
+      "nextPage": "page-6"
+    },
+    {
+      "number": "6",
+      "slug": "page-6",
+      "file": "page-6.html",
+      "audio": "audios/pagina06.mp3",
+      "title": "Página 6",
+      "showBackBtn": true,
+      "prevPage": "page-4-5",
+      "nextPage": "page-7"
+    },
+    {
+      "number": "7",
+      "slug": "page-7",
+      "file": "page-7.html",
+      "audio": "audios/pagina07.mp3",
+      "title": "Página 7",
+      "showBackBtn": true,
+      "prevPage": "page-6",
+      "nextPage": "page-8"
+    },
+    {
+      "number": "8",
+      "slug": "page-8",
+      "file": "page-8.html",
+      "audio": "audios/pagina08.mp3",
+      "title": "Página 8",
+      "showBackBtn": true,
+      "prevPage": "page-7",
+      "nextPage": "page-9"
+    },
+    {
+      "number": "9",
+      "slug": "page-9",
+      "file": "page-9.html",
+      "audio": "audios/pagina09.mp3",
+      "title": "Página 9",
+      "showBackBtn": true,
+      "prevPage": "page-8",
+      "nextPage": "page-10"
+    },
+    {
+      "number": "10",
+      "slug": "page-10",
+      "file": "page-10.html",
+      "audio": "audios/pagina10.mp3",
+      "title": "Página 10",
+      "showBackBtn": true,
+      "prevPage": "page-9",
+      "nextPage": "page-11"
+    },
+    {
+      "number": "11",
+      "slug": "page-11",
+      "file": "page-11.html",
+      "audio": "audios/pagina11.mp3",
+      "title": "Página 11",
+      "showBackBtn": true,
+      "prevPage": "page-10",
+      "nextPage": "page-12"
+    },
+    {
+      "number": "12",
+      "slug": "page-12",
+      "file": "page-12.html",
+      "audio": "audios/pagina12.mp3",
+      "title": "Página 12",
+      "showBackBtn": true,
+      "prevPage": "page-11",
+      "nextPage": "page-13"
+    },
+    {
+      "number": "13",
+      "slug": "page-13",
+      "file": "page-13.html",
+      "audio": "audios/pagina13.mp3",
+      "title": "Página 13",
+      "showBackBtn": true,
+      "prevPage": "page-12",
+      "nextPage": "page-14-15"
+    },
+    {
+      "number": "14-15",
+      "slug": "page-14-15",
+      "file": "page-14-15.html",
+      "audio": "audios/pagina14e15.mp3",
+      "title": "Página 14 & 15",
+      "showBackBtn": true,
+      "prevPage": "page-13",
+      "nextPage": "page-16"
+    },
+    {
+      "number": "16",
+      "slug": "page-16",
+      "file": "page-16.html",
+      "audio": "audios/pagina16.mp3",
+      "title": "Página 16",
+      "showBackBtn": true,
+      "prevPage": "page-14-15",
+      "nextPage": "page-17"
+    },
+    {
+      "number": "17",
+      "slug": "page-17",
+      "file": "page-17.html",
+      "audio": "audios/pagina17.mp3",
+      "title": "Página 17",
+      "showBackBtn": true,
+      "prevPage": "page-16",
+      "nextPage": "page-18"
+    },
+    {
+      "number": "18",
+      "slug": "page-18",
+      "file": "page-18.html",
+      "audio": "audios/pagina18.mp3",
+      "title": "Página 18",
+      "showBackBtn": true,
+      "prevPage": "page-17",
+      "nextPage": "page-19"
+    },
+    {
+      "number": "19",
+      "slug": "page-19",
+      "file": "page-19.html",
+      "audio": "audios/pagina19.mp3",
+      "title": "Página 19",
+      "showBackBtn": true,
+      "prevPage": "page-18",
+      "nextPage": "page-20"
+    },
+    {
+      "number": "20",
+      "slug": "page-20",
+      "file": "page-20.html",
+      "audio": "audios/pagina20.mp3",
+      "title": "Página 20",
+      "showBackBtn": true,
+      "prevPage": "page-19",
+      "nextPage": "page-21"
+    },
+    {
+      "number": "21",
+      "slug": "page-21",
+      "file": "page-21.html",
+      "audio": "audios/pagina21.mp3",
+      "title": "Página 21",
+      "showBackBtn": true,
+      "prevPage": "page-20",
+      "nextPage": "page-22"
+    },
+    {
+      "number": "22",
+      "slug": "page-22",
+      "file": "page-22.html",
+      "audio": "audios/pagina22.mp3",
+      "title": "Página 22",
+      "showBackBtn": true,
+      "prevPage": "page-21",
+      "nextPage": "page-23"
+    },
+    {
+      "number": "23",
+      "slug": "page-23",
+      "file": "page-23.html",
+      "audio": "audios/pagina23.mp3",
+      "title": "Página 23",
+      "showBackBtn": true,
+      "prevPage": "page-22",
+      "nextPage": "page-24"
+    },
+    {
+      "number": "24",
+      "slug": "page-24",
+      "file": "page-24.html",
+      "audio": "audios/pagina24.mp3",
+      "title": "Página 24",
+      "showBackBtn": true,
+      "prevPage": "page-23",
+      "nextPage": "page-25"
+    },
+    {
+      "number": "25",
+      "slug": "page-25",
+      "file": "page-25.html",
+      "audio": "audios/pagina25.mp3",
+      "title": "Página 25",
+      "showBackBtn": true,
+      "prevPage": "page-24",
+      "nextPage": "page-final"
+    },
+    {
+      "number": "final",
+      "slug": "page-final",
+      "file": "page-final.html",
+      "audio": null,
+      "title": "Página Final",
+      "showBackBtn": false,
+      "prevPage": "page-25",
+      "isFinalPage": true
+    }
+  ],
+  "home": {
+    "title": "A missão do Sabão Espumudo",
+    "browserTitle": "A missão do Sabão Espumudo",
+    "subtitle": "ÁUDIOBOOK IMERSIVO",
+    "titleImage": "./img/titulo.png",
+    "characterImage": "./img/menino.png",
+    "startButtonText": "INICIAR",
+    "startButtonLink": "pages/page-1.html"
+  },
+  "header": {
+    "links": {
+      "instagramUrl": "https://www.instagram.com/lorenajacob.st/",
+      "collectionUrl": "#",
+      "shopUrl": "https://www.lorenajacob.com.br/shop",
+      "siteUrl": "https://www.lorenajacob.com.br/",
+      "whatsappUrl": "https://api.whatsapp.com/send/?phone=5527998206121"
+    },
+    "labels": {
+      "collection": "COLEÇÃO",
+      "shop": "LOJA",
+      "site": "SITE",
+      "contact": "ENTRE EM CONTATO"
+    }
+  },
+  "footer": {
+    "copyright": "©2025 Lorena Jacob • Todos os Direitos Reservados",
+    "websiteUrl": "https://www.lorenajacob.com.br/",
+    "instagramUrl": "https://www.instagram.com/lorenajacob.st/",
+    "whatsappUrl": "https://wa.me/5527998206121?text=Ol%C3%A1%2C%20estou%20com%20problemas%20no%20%C3%A1udiobook%20do%20livro%20%22A%20miss%C3%A3o%20do%20Sab%C3%A3o%20Espumudo%22"
+  },
+  "helpSection": {
+    "text": "Problemas com o áudio?",
+    "buttonText": "Entre em contato aqui",
+    "whatsappUrl": "https://wa.me/5527998206121?text=Ol%C3%A1%2C%20estou%20com%20problemas%20no%20%C3%A1udiobook%20do%20livro%20%22A%20miss%C3%A3o%20do%20Sab%C3%A3o%20Espumudo%22"
+  },
+  "final": {
+    "textHtml": "<span class=\"parte-branca\">QUANDO EU CUIDO DO<br>MEU CORPO,</span>ELE CUIDA<br>DE MIM TAMBÉM.",
+    "buttonText": "Voltar ao início",
+    "buttonLink": "../index.html",
+    "backgroundDesktop": "./img/background-final-pc.jpg",
+    "backgroundMobile": "./img/background-final-mobile.jpg"
+  }
+}
