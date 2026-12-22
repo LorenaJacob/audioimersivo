@@ -92,9 +92,8 @@ function applyHeaderConfig(config) {
     }
 
     const desktopItems = header.querySelectorAll(".menu-desktop .item-menu");
-    updateLinkWithText(desktopItems[0], config.header.links?.collectionUrl, config.header.labels?.collection);
-    updateLinkWithText(desktopItems[1], config.header.links?.shopUrl, config.header.labels?.shop);
-    updateLinkWithText(desktopItems[2], config.header.links?.siteUrl, config.header.labels?.site);
+    updateLinkWithText(findMenuItem(desktopItems, "icon-loja"), config.header.links?.shopUrl, config.header.labels?.shop);
+    updateLinkWithText(findMenuItem(desktopItems, "icon-site"), config.header.links?.siteUrl, config.header.labels?.site);
 
     const desktopContact = header.querySelector(".btn-contato");
     updateLinkWithText(desktopContact, config.header.links?.whatsappUrl, config.header.labels?.contact);
@@ -105,9 +104,8 @@ function applyHeaderConfig(config) {
     }
 
     const mobileItems = mobileMenu.querySelectorAll(".menu-mobile-item");
-    updateLinkWithText(mobileItems[0], config.header.links?.collectionUrl, config.header.labels?.collection);
-    updateLinkWithText(mobileItems[1], config.header.links?.shopUrl, config.header.labels?.shop);
-    updateLinkWithText(mobileItems[2], config.header.links?.siteUrl, config.header.labels?.site);
+    updateLinkWithText(findMenuItem(mobileItems, "icon-loja"), config.header.links?.shopUrl, config.header.labels?.shop);
+    updateLinkWithText(findMenuItem(mobileItems, "icon-site"), config.header.links?.siteUrl, config.header.labels?.site);
 
     const mobileContact = mobileMenu.querySelector(".menu-btn-contato");
     updateLinkWithText(mobileContact, config.header.links?.whatsappUrl, config.header.labels?.contact);
@@ -213,6 +211,10 @@ function applyFinalBackground(finalConfig, configUrl) {
 
     updateBackground();
     mobileMedia.addEventListener("change", updateBackground);
+}
+
+function findMenuItem(items, iconName) {
+    return Array.from(items).find((item) => item.querySelector(`img[src*="${iconName}"]`)) || null;
 }
 
 function updateLinkWithText(linkEl, href, text) {
